@@ -9,6 +9,8 @@ Welcome to the **3D Computer Vision Suite** for **IF5152**. This repository prov
 5. **Neural Radiance Fields & 3D Gaussian Splatting**: Dense volume rendering (NeRF) vs. sparse primitive splatting (3DGS)
 6. **Structure-Aware 3D Representations**: Part sets, relationship graphs, hierarchical graphs (StructureNet), and shape programs
 
+> **Student Project Assignment (Individual Reproducibility Project):** See [`../IF5152-Project-Assignment.md`](../IF5152-Project-Assignment.md) for the course-wide paper-replication tracks (covering 3D Vision, Generative Models, Video Understanding, and Deployment & Edge AI), Google Colab/Kaggle scope, reproducibility report template, AI-usage audit, and grading rubric.
+
 ---
 
 ## 📊 The 3D Representations Taxonomy
