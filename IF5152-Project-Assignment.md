@@ -1,7 +1,7 @@
 # IF5152 Deep Learning for Computer Vision — Reproducibility Project
 
 **Format:** Individual Project  
-**Deadline:** Sat, 5 Dec 2026, 23:59 WIB / Western Indonesia Time  
+**Deadline:** Jumat, 11 Dec 2026, 23:59 WIB / Western Indonesia Time  
 **Primary Compute Environment:** Google Colab (T4 16GB) or Kaggle Notebooks (T4 / P100 16GB); students with access to other accelerators (Apple Silicon `mps`, local/cloud NVIDIA GPUs) may use them.  
 **AI Coding Tools:** Permitted and encouraged (with mandatory verification & audit).
 
